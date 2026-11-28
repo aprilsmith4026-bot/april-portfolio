@@ -235,6 +235,12 @@ export default function Home() {
                 solutions technical teams can build and users can adopt.
               </p>
 
+              <div className="mt-8">
+                <Link href="/customer-experience" className="inline-flex rounded-lg border border-sky-400 px-5 py-3 text-sm font-semibold text-sky-400 transition hover:bg-sky-400 hover:text-black">
+                  Explore Customer &amp; Partner Experience →
+                </Link>
+              </div>
+
               {/* CONTACT LINKS */}
               <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm font-medium text-zinc-300">
                 <a
