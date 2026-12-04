@@ -218,7 +218,7 @@ export default function Home() {
           {/* INTRODUCTION */}
             <div className="max-w-4xl">
               <p className="mb-5 text-sm font-semibold uppercase tracking-[0.3em] text-sky-400">
-                Implementation • Integration • Automation
+                Customer Onboarding • Go-Live
               </p>
 
               <h1 className="text-5xl font-bold tracking-tight sm:text-7xl">
@@ -226,16 +226,19 @@ export default function Home() {
               </h1>
 
               <h2 className="mt-6 max-w-3xl text-3xl font-semibold leading-tight text-zinc-200 sm:text-4xl">
-                I turn complex operational processes into clear, scalable
-                technology solutions.
+                Logistics Implementation | TMS &amp; EDI
               </h2>
 
               <p className="mt-8 max-w-2xl text-lg leading-8 text-zinc-400">
-                I translate business needs into requirements, workflows, and
-                solutions technical teams can build and users can adopt.
+                I onboard retail customers and their vendors in transportation management systems,
+                and I set up and test EDI integrations with carriers. My work includes validating data,
+                training users, and coordinating cutovers so customers and partners are ready for go-live.
               </p>
 
-              <div className="mt-8">
+              <div className="mt-8 flex flex-wrap items-center gap-3">
+                <a href="#selected-work" className="inline-flex rounded-lg bg-sky-400 px-5 py-3 text-sm font-semibold text-black transition hover:bg-sky-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400">
+                  View Case Studies
+                </a>
                 <Link href="/customer-experience" className="inline-flex rounded-lg border border-sky-400 px-5 py-3 text-sm font-semibold text-sky-400 transition hover:bg-sky-400 hover:text-black">
                   Explore Customer &amp; Partner Experience →
                 </Link>
@@ -270,56 +273,6 @@ export default function Home() {
               </div>
             </div>
 
-        </div>
-      </section>
-
-      {/* =========================================================
-          RESPONSIBILITIES & PROJECTS
-      ========================================================= */}
-      <section id="responsibilities-projects" className="bg-black text-white">
-        <div className="mx-auto w-full max-w-6xl px-8 py-16 sm:py-20">
-          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-sky-400">
-            Responsibilities &amp; Projects
-          </p>
-          <h2 className="mt-4 max-w-3xl text-3xl font-bold tracking-tight sm:text-4xl">
-            Experience you can explore.
-          </h2>
-          <p className="mt-5 max-w-3xl text-lg leading-8 text-zinc-400">
-            Select a project to see where I applied each responsibility.
-          </p>
-
-          {/* Three columns on desktop, stacked responsibility groups on mobile. */}
-          <div className="mt-10 border-b border-zinc-800">
-            <div className="hidden grid-cols-12 gap-6 border-b border-zinc-600 pb-4 text-xs font-semibold uppercase tracking-[0.12em] text-zinc-400 md:grid">
-              <div className="col-span-3">Project Responsibility</div>
-              <div className="col-span-5">What I Actually Did</div>
-              <div className="col-span-4">Projects</div>
-            </div>
-            {responsibilities.map(({ responsibility, description, projects }) => (
-              <div
-                key={responsibility}
-                className="grid gap-3 border-t border-zinc-800 py-6 first:border-t-0 md:grid-cols-12 md:gap-6 md:py-7"
-              >
-                <h3 className="text-base font-semibold leading-6 text-white md:col-span-3">
-                  {responsibility}
-                </h3>
-                <p className="text-sm leading-6 text-zinc-300 md:col-span-5">
-                  {description}
-                </p>
-                <div className="flex flex-col items-start gap-2 md:col-span-4">
-                  {projects.map(({ title, href }) => (
-                    <Link
-                      key={href}
-                      href={href}
-                      className="text-sm leading-6 text-sky-400 underline-offset-4 transition hover:text-sky-300 hover:underline focus-visible:rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
-                    >
-                      {title}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -523,6 +476,56 @@ export default function Home() {
             </article>
           </div>
 
+        </div>
+      </section>
+
+      {/* =========================================================
+          RESPONSIBILITIES & PROJECTS
+      ========================================================= */}
+      <section id="responsibilities-projects" className="bg-black text-white">
+        <div className="mx-auto w-full max-w-6xl px-8 py-16 sm:py-20">
+          <p className="text-sm font-semibold uppercase tracking-[0.3em] text-sky-400">
+            Responsibilities &amp; Projects
+          </p>
+          <h2 className="mt-4 max-w-3xl text-3xl font-bold tracking-tight sm:text-4xl">
+            Experience you can explore.
+          </h2>
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-zinc-400">
+            Select a project to see where I applied each responsibility.
+          </p>
+
+          {/* Three columns on desktop, stacked responsibility groups on mobile. */}
+          <div className="mt-10 border-b border-zinc-800">
+            <div className="hidden grid-cols-12 gap-6 border-b border-zinc-600 pb-4 text-xs font-semibold uppercase tracking-[0.12em] text-zinc-400 md:grid">
+              <div className="col-span-3">Project Responsibility</div>
+              <div className="col-span-5">What I Actually Did</div>
+              <div className="col-span-4">Projects</div>
+            </div>
+            {responsibilities.map(({ responsibility, description, projects }) => (
+              <div
+                key={responsibility}
+                className="grid gap-3 border-t border-zinc-800 py-6 first:border-t-0 md:grid-cols-12 md:gap-6 md:py-7"
+              >
+                <h3 className="text-base font-semibold leading-6 text-white md:col-span-3">
+                  {responsibility}
+                </h3>
+                <p className="text-sm leading-6 text-zinc-300 md:col-span-5">
+                  {description}
+                </p>
+                <div className="flex flex-col items-start gap-2 md:col-span-4">
+                  {projects.map(({ title, href }) => (
+                    <Link
+                      key={href}
+                      href={href}
+                      className="text-sm leading-6 text-sky-400 underline-offset-4 transition hover:text-sky-300 hover:underline focus-visible:rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
+                    >
+                      {title}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
